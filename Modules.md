@@ -1,6 +1,8 @@
 # Modules - Basics
 Every terraform code is essentially a module but to use it as a module we need to change few things. Basically, we need to remove all hard coded values and make use of parameters. Modules are useful when you have similar code across your environmants (Prod/Dev/Test etc) and you don't want to repeat yourself. Below is an example of how modules can be helpful in acheiving DRY configuration.
 
+Note: Files for reference are also [available here](https://github.com/manojjawalkar/terraform/tree/main/terraform-modules/basics) 
+
 Let's take a simple example where you want to provision an EC2 instance. You have two environments Prod and Dev. The directory structure currently looks like
 ```
 .
